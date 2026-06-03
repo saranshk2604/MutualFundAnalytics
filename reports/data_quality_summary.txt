@@ -1,0 +1,123 @@
+DAY 1 REPORT – DATA INGESTION AND EXPLORATION
+
+Project: Mutual Fund Analytics Platform
+
+OBJECTIVES COMPLETED
+
+1. Created project folder structure and initialized Git repository.
+2. Configured Python virtual environment and installed required libraries.
+3. Loaded all 10 CSV datasets using Pandas.
+4. Performed dataset profiling including shape, columns, missing values, and duplicate checks.
+5. Conducted exploratory analysis on fund master dataset.
+6. Validated AMFI codes between fund_master and nav_history datasets.
+7. Integrated MFAPI and fetched live NAV data for multiple mutual fund schemes.
+8. Generated data quality assessment report.
+
+DATASET QUALITY REVIEW
+
+01_fund_master.csv
+
+* Records: 40
+* Missing Values: 0
+* Duplicate Rows: 0
+
+02_nav_history.csv
+
+* Records: 46,000
+* Missing Values: 0
+* Duplicate Rows: 0
+
+03_aum_by_fund_house.csv
+
+* Missing Values: 0
+* Duplicate Rows: 0
+
+04_monthly_sip_inflows.csv
+
+* 12 missing values in yoy_growth_pct
+* Missing values appear expected because prior-year comparison data is unavailable for initial periods
+
+05_category_inflows.csv
+
+* Missing Values: 0
+* Duplicate Rows: 0
+
+06_industry_folio_count.csv
+
+* Missing Values: 0
+* Duplicate Rows: 0
+
+07_scheme_performance.csv
+
+* Missing Values: 0
+* Duplicate Rows: 0
+
+08_investor_transactions.csv
+
+* Missing Values: 0
+* Duplicate Rows: 0
+
+09_portfolio_holdings.csv
+
+* Missing Values: 0
+* Duplicate Rows: 0
+
+10_benchmark_indices.csv
+
+* Missing Values: 0
+* Duplicate Rows: 0
+
+EXPLORATORY FINDINGS
+
+Fund Houses Identified: 10
+
+Categories:
+
+* Equity
+* Debt
+
+Sub-Categories:
+
+* Large Cap
+* Small Cap
+* Mid Cap
+* Flexi Cap
+* Large & Mid Cap
+* ELSS
+* Value
+* Index
+* Index/ETF
+* Liquid
+* Gilt
+* Short Duration
+
+Risk Categories:
+
+* Low
+* Moderate
+* Moderately High
+* High
+* Very High
+
+AMFI CODE VALIDATION
+
+Total AMFI Codes Checked: 40
+
+Validation Result:
+
+* All AMFI codes present in fund_master were found in nav_history.
+* Missing Codes: 0
+
+Conclusion:
+Dataset relationships are complete and consistent.
+
+LIVE NAV INTEGRATION
+
+Successfully connected to MFAPI and retrieved live NAV data.
+
+Observation:
+Some AMFI codes returned scheme names different from those listed in the assignment document, indicating possible changes in scheme mapping or outdated reference codes.
+
+OVERALL CONCLUSION
+
+The datasets demonstrate excellent quality with no duplicate records and minimal missing values. Data ingestion, validation, exploration, and live NAV integration were successfully completed. The project environment is ready for subsequent analytics, dashboarding, and reporting tasks.
